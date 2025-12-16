@@ -1,0 +1,4 @@
+1,admin,admin123,admin,System Administrator
+1000,malik,123,student,malikoaliya
+1001,hello,123,student,hello1
+1002,malik1,123,admin,malik123

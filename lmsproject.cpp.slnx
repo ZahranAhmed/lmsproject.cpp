@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lmsproject.cpp/lmsproject.cpp.vcxproj" Id="abb7a49e-431e-41d0-9f60-31e2ba28a6bc" />
+</Solution>
